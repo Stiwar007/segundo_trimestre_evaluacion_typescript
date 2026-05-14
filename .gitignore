@@ -1,0 +1,11 @@
+# Dependencias (el equivalente al venv)
+node_modules/
+
+# Archivos de compilación (la carpeta donde sale el JS final)
+dist/
+build/
+out/
+
+# Logs y variables de entorno
+npm-debug.log*
+.env
